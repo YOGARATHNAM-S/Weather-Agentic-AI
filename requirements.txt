@@ -1,4 +1,4 @@
-# Example requirements for Agentic AI Building Blocks using Amazon Bedrock
+streamlit
 boto3
 flask
 python-dotenv
